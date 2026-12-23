@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201d19">
+  <title>Hestia</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Thread history">
+      <a class="brand" href="#" aria-label="Hestia home"><span class="mark" aria-hidden="true"></span>Hestia</a>
+      <button class="new-thread" id="new-thread" type="button"><span aria-hidden="true">+</span> New thread</button>
+      <nav class="history" aria-label="Threads">
+        <h2>Threads</h2>
+        <div id="thread-list"></div>
+      </nav>
+    </aside>
+    <main>
+      <header class="topbar">
+        <button class="menu" id="menu" type="button" aria-controls="sidebar" aria-expanded="false">Threads</button>
+        <h1 id="thread-title">New thread</h1>
+        <span class="model" id="model"></span>
+      </header>
+      <div class="conversation" id="conversation" tabindex="0" aria-label="Conversation">
+        <section class="welcome" id="welcome">
+          <span class="mark welcome-mark" aria-hidden="true"></span>
+          <h2>What’s on your mind?</h2>
+        </section>
+        <div class="messages content-width" id="messages" hidden></div>
+      </div>
+      <footer class="composer-area content-width">
+        <div class="feedback" id="feedback" hidden>
+          <p id="status" role="status"></p>
+          <button type="button" id="retry" hidden>Retry reply</button>
+        </div>
+        <form class="composer" id="composer">
+          <label class="sr-only" for="prompt">Message Hestia</label>
+          <textarea id="prompt" rows="2" maxlength="24000" placeholder="Message Hestia" required></textarea>
+          <button type="submit" id="send" class="send" aria-label="Send message" title="Send message" disabled>↑</button>
+        </form>
+        <p class="hint">Enter to send · Shift + Enter for a new line</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

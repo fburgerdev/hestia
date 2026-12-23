@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+node_modules/
+/threads/*.tmp
+# Remove this rule only in a private repository if you want to track chat history.
+/threads/*.json
